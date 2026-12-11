@@ -124,7 +124,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <header>
     <h1>中小企業省力化投資補助金（一般型）<br>事業計画書 作成補助ツール</h1>
     <p class="lead">コンサルティングで作った<b>基本データ</b>を最上部に貼り、各項目では<b>買うもの・対象経費など決まっていることだけ</b>入力します。項目ごとにプロンプトをコピーしてAIに渡せば、その項目の文章が出てきます。最後に「統合」で全項目を一括化できます。</p>
-    <a class="gov-link" href="https://portal.shoryokuka.smrj.go.jp/ippan/login" target="_blank" rel="noopener">▶ 省力化投資補助金 申請システム（電子申請ポータル）を開く（別タブ）</a>
+    <a class="gov-link" href="https://portal.shoryokuka.smrj.go.jp/ippan/login" target="_blank" rel="noopener">▶ 中小企業省力化投資補助金 申請システム（電子申請ポータル）を開く（別タブ）</a>
   </header>
 
   <div class="mode">
@@ -754,12 +754,12 @@ function downloadMd(text, baseName, btn, restoreLabel){
 document.getElementById("mergeDlBtn").addEventListener("click", function(){
   var t = buildMerge();
   document.getElementById("mergeOut").textContent = t;
-  downloadMd(t, "省力化投資補助金_統合プロンプト", this, "MDファイルで保存");
+  downloadMd(t, "中小企業省力化投資補助金_統合プロンプト", this, "MDファイルで保存");
 });
 document.getElementById("resultDlBtn").addEventListener("click", function(){
   var t = buildResultMerge();
   document.getElementById("resultOut").textContent = t;
-  downloadMd(t, "省力化投資補助金_事業計画書_完成原稿", this, "MDファイルで保存");
+  downloadMd(t, "中小企業省力化投資補助金_事業計画書_完成原稿", this, "MDファイルで保存");
 });
 document.getElementById("clearBtn").addEventListener("click", function(){
   document.querySelectorAll("input,textarea").forEach(function(el){ el.value=""; });
